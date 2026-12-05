@@ -7,7 +7,7 @@ COPY system_files /system_files
 COPY repo_files /repo_files
 
 # Base Image
-FROM ghcr.io/ublue-os/bazzite:stable@sha256:010694887473b8e72ae5acff044d630c67cd50001cc774ea7cfa85454ec7edf1
+FROM ghcr.io/ublue-os/bazzite:stable@sha256:a6061d1f2e9399d39b4a523c1b8e85275e65f53c456ae87e778e5646ed51420d
 
 ## Other possible base images include:
 # FROM ghcr.io/ublue-os/bazzite:testing
