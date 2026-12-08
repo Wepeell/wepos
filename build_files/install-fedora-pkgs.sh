@@ -5,6 +5,7 @@ set -ouex pipefail
 # Packages to install
 packages=(
     borgbackup
+    brightnessctl
     micro
     niri
     noctalia
