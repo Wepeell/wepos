@@ -6,6 +6,7 @@ This is a personal custom image of [Bazzite](https://github.com/ublue-os/bazzite
 
 ### Fedora Repo
 - [Borg Backup](https://github.com/borgbackup/borg)
+- [brightnessctl](https://github.com/Hummer12007/brightnessctl)
 - [Micro](https://github.com/micro-editor/MICRO)
 - [Niri](https://github.com/niri-wm/niri)
 - [Noctalia](https://github.com/noctalia-dev/noctalia)
