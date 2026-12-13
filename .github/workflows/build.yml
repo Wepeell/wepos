@@ -126,12 +126,12 @@ jobs:
             ${DEFAULT_TAG}
 
       # https://github.com/coreos/chunkah for more info
-      # - name: Rechunk with Chunkah
-      #   id: rechunk
-      #   run: |
-      #     just rechunk \
-      #       ${IMAGE_NAME} \
-      #       ${DEFAULT_TAG}
+      - name: Rechunk with Chunkah
+        id: rechunk
+        run: |
+          just rechunk \
+            ${IMAGE_NAME} \
+            ${DEFAULT_TAG}
 
       - name: Tag Image
         id: tag-images
