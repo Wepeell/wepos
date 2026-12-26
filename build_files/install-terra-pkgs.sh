@@ -5,6 +5,7 @@ set -ouex pipefail
 # Packages to install
 packages=(
     klassy
+    noctalia-greeter
     starship
 )
 
@@ -37,3 +38,8 @@ if command -v starship &>/dev/null; then
     eval "$(starship init bash)"
 fi
 EOF
+
+### Noctalia Greeter
+sed -i '/^\[default_session\]/,/^\[/ s|^command = .*|command = "/usr/bin/noctalia-greeter-session"|' /etc/greetd/config.toml
+systemctl disable plasmalogin.service
+systemctl enable greetd
