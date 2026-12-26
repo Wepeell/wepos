@@ -5,7 +5,7 @@ set -ouex pipefail
 # Repos to enable
 repos=(
     codifryed/CoolerControl
-    # errornointernet/packages # Revert me: add this back if wl-screenrec gets updated
+    errornointernet/packages
     faugus/faugus-launcher
 )
 
@@ -13,9 +13,9 @@ repos=(
 packages=(
     coolercontrol
     coolercontrold
-    liquidctl # CoolerControl dependency
     faugus-launcher
-    # wl-screenrec # Revert me: add this back if wl-screenrec gets updated
+    liquidctl # CoolerControl dependency
+    wl-screenrec
 )
 
 # Enable repos
