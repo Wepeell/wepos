@@ -13,8 +13,8 @@ repos=(
 packages=(
     coolercontrol
     coolercontrold
-    liquidctl # CoolerControl dependency
     faugus-launcher
+    liquidctl # CoolerControl dependency
     wl-screenrec
 )
 
