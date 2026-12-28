@@ -19,6 +19,7 @@ This is a personal custom image of [Bazzite](https://github.com/ublue-os/bazzite
 ### Fedora Copr
 - [CoolerControl](https://gitlab.com/coolercontrol/coolercontrol)
 - [Faugus Launcher](https://github.com/Faugus/faugus-launcher)
+- [Vermouth](https://github.com/dekomote/vermouth)
 - [wl-screenrec](https://github.com/rosalyntg/wl-screenrec)
 
 ### Terra Repo
