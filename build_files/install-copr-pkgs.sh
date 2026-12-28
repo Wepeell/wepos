@@ -5,6 +5,7 @@ set -ouex pipefail
 # Repos to enable
 repos=(
     codifryed/CoolerControl
+    dekomote/Vermouth
     errornointernet/packages
     faugus/faugus-launcher
 )
@@ -15,6 +16,7 @@ packages=(
     coolercontrold
     faugus-launcher
     liquidctl # CoolerControl dependency
+    vermouth
     wl-screenrec
 )
 
