@@ -8,7 +8,6 @@ packages=(
     brightnessctl
     micro
     niri
-    noctalia
     plasma-wallpapers-dynamic
     plasma-wallpapers-dynamic-builder
     playerctl

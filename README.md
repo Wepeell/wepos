@@ -9,7 +9,6 @@ This is a personal custom image of [Bazzite](https://github.com/ublue-os/bazzite
 - [brightnessctl](https://github.com/Hummer12007/brightnessctl)
 - [Micro](https://github.com/micro-editor/MICRO)
 - [Niri](https://github.com/niri-wm/niri)
-- [Noctalia](https://github.com/noctalia-dev/noctalia)
 - [plasma5-wallpapers-dynamic](https://github.com/zzag/plasma5-wallpapers-dynamic)
 - [Playerctl](https://github.com/altdesktop/playerctl)
 - [Podman Compose](https://github.com/containers/podman-compose)
