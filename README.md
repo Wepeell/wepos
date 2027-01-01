@@ -7,6 +7,7 @@ This is a personal custom image of [Bazzite](https://github.com/ublue-os/bazzite
 ### Fedora Repo
 - [Borg Backup](https://github.com/borgbackup/borg)
 - [brightnessctl](https://github.com/Hummer12007/brightnessctl)
+- [Dux Modular Shell](https://github.com/duxlabs-dev/dux-shell)
 - [Micro](https://github.com/micro-editor/MICRO)
 - [Niri](https://github.com/niri-wm/niri)
 - [plasma5-wallpapers-dynamic](https://github.com/zzag/plasma5-wallpapers-dynamic)

@@ -19,7 +19,9 @@ rm -f /etc/skel/.config/autostart/steam.desktop
 # Clean up directories to make linter stop complaining
 rm -rf /run/dnf
 rm -rf /run/fcp-server
+rm -rf /run/selinux-policy
 rm -rf /var/lib/dnf/repos
+rm -rf /var/lib/greetd
 
 ### Add kargs
 # tee "/usr/lib/bootc/kargs.d/99-amd.toml" <<'EOF'

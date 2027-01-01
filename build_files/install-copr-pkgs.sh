@@ -6,6 +6,8 @@ set -ouex pipefail
 repos=(
     codifryed/CoolerControl
     dekomote/Vermouth
+    duxlabs/dms
+    duxlabs/dux-repo
     errornointernet/packages
     faugus/faugus-launcher
 )
@@ -14,8 +16,12 @@ repos=(
 packages=(
     coolercontrol
     coolercontrold
+    dms
+    dux-greeter
+    dux-qt-runtime
     faugus-launcher
     liquidctl # CoolerControl dependency
+    matugen
     vermouth
     wl-screenrec
 )
